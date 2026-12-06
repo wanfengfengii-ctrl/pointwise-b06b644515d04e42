@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "kind": "api",
+  "setup": [],
+  "start": ["python3", "-B", "handoff_fixture.py", "serve", "${POINTWISE_HOST}", "${POINTWISE_PORT}"],
+  "readiness_path": "/rounds/evening",
+  "verify": ["python3", "-B", "check_project.py"],
+  "demo": ["python3", "-B", "handoff_fixture.py", "control"]
+}
